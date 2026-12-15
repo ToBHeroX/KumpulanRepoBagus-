@@ -2,6 +2,9 @@
 
 Repo yang pernah dikirim Surya ke Alice, supaya tidak memenuhi memori dan gampang dibagikan. Diperbarui 2026-12-15.
 
+> [!WARNING]
+> **Hati-hati sebelum mengambil/memakai repo dari daftar ini.** Daftar ini cuma kumpulan tautan, bukan jaminan aman. Cek dulu isi dan README-nya, jangan asal install atau menjalankan kode/skrip dari repo mana pun, perhatikan lisensinya, dan pikirkan keamanan (token/API key, akses file, jaringan) sebelum dipakai. Pakai atas risiko sendiri.
+
 ## Terpasang / dipakai
 
 | Repo | Kegunaan | Status |
