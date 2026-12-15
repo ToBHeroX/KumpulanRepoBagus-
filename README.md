@@ -29,6 +29,10 @@ Repo yang pernah dikirim Surya ke Alice, supaya tidak memenuhi memori dan gampan
 | [gka/chroma.js](https://github.com/gka/chroma.js) | Library warna JS (konversi, gradasi, skala) | Tersimpan |
 | [argyleink/open-props](https://github.com/argyleink/open-props) | CSS custom properties siap pakai | Tersimpan |
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Headless browser ringan untuk AI agent (MCP native, agent mode) | Tersimpan; belum diinstall |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Framework AI agent self-improving (memori, skill dari pengalaman, gateway chat) | Tersimpan (sparse); belum diinstall/dijalankan |
+| [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | Terjemahkan PDF ilmiah sambil mempertahankan layout/rumus/tabel | Tersimpan; belum diinstall |
+| [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) | Ekstensi Free Game Claimer (Epic/Steam/GOG/IndieGala/Prime) | Tersimpan; pakai mode list-only saja, auto-claim berisiko ToS |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Paket skill router reverse engineering / pentest / CTF untuk AI agent | Tersimpan; belum diinstall/dijalankan, tinjau per modul dulu |
 
 ## Koleksi skill
 
